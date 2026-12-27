@@ -1,0 +1,24 @@
+.chat-log {
+  min-height: 320px;
+  max-height: 520px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.msg-row {
+  flex: 0 0 auto;
+  min-height: fit-content;
+}
+
+.msg-bubble {
+  max-width: 84%;
+  min-width: 0;
+  height: auto;
+  flex: 0 0 auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
